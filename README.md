@@ -21,6 +21,8 @@ Your phone and TV must be on the same Wi-Fi network. Zapling checks this page fo
 - Voice commands in English and Turkish
 - Typing into the TV's own search boxes from your phone (YouTube and Netflix use their own keyboards, so this doesn't work inside them)
 - Home screen widgets
+- Sleep timer
+- Share a YouTube video from your phone to the TV
 
 ## Good to know
 
