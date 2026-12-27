@@ -1,0 +1,49 @@
+<img src="images/icon.png" width="96" alt="Zapling icon">
+
+# Zapling
+
+A TV remote for Samsung smart TVs, on your Android phone. In English and Turkish. No ads, no account.
+
+<img src="images/remote.png" width="220" alt="Remote screen"> <img src="images/voice.png" width="220" alt="Voice commands"> <img src="images/widgets.png" width="220" alt="Home screen widgets">
+
+## Install
+
+1. Download `Zapling.apk` from the [latest release](https://github.com/selcukkarakoyun/zapling/releases/latest).
+2. Open it on your phone and allow the install.
+3. Turn on the TV, open Zapling, tap **Find and connect my TV**, then choose **Allow** on the TV.
+
+Your phone and TV must be on the same Wi-Fi network. Zapling checks this page for new versions and offers to install them.
+
+## What it does
+
+- Directions, volume, channels, numbers, source and power off
+- One-tap apps and a button for your games console (HDMI)
+- Voice commands in English and Turkish
+- Typing on the TV with your phone's keyboard
+- Home screen widgets
+
+## Good to know
+
+- Needs Android 8 or newer.
+- Tested with one TV: a 2018 Samsung UE50NU7400. Other Samsung TVs with Tizen (2016 and newer) may work.
+- It can turn the TV off, but on the tested TV it could not turn it on.
+
+## Privacy
+
+Zapling talks to your TV over your own network and has no server, analytics or ads. Voice commands use your phone's speech recognition service. To look for updates, the app contacts GitHub.
+
+---
+
+## Türkçe
+
+Samsung akıllı TV'ler için Android kumanda uygulaması. Reklam ve hesap yok.
+
+1. [Son sürümden](https://github.com/selcukkarakoyun/zapling/releases/latest) `Zapling.apk` dosyasını indir.
+2. Telefonunda aç ve kuruluma izin ver.
+3. TV'yi aç, Zapling'de **TV'yi bul ve bağlan**'a bas, TV'de **İzin ver**'i seç.
+
+Telefon ve TV aynı Wi-Fi ağında olmalı. Uygulama yeni sürümleri buradan kendisi bulur.
+
+---
+
+Zapling is an independent app. It is not made by or affiliated with Samsung or any of the apps it can open. All names belong to their owners.
