@@ -1,5 +1,5 @@
-- Fixed updates getting stuck on "Installing…". If you are on 1.4 or older and it gets stuck, download and install this version by hand once
+- App buttons show just the logo symbol, without the name, when the logo has one. Other logos are larger too. The same goes for the apps widget
 
 ---
 
-- Güncellemenin "Kuruluyor…" yazısında takılması düzeltildi. 1.4 ya da daha eski sürümde takılırsan bu sürümü bir kez elle indirip kur
+- Uygulama düğmelerinde, logonun simgesi varsa yazısız, yalnız simge görünüyor. Öteki logolar da büyüdü. Uygulamalar widget'ında da aynısı geçerli
