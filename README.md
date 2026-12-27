@@ -17,7 +17,7 @@ Your phone and TV must be on the same Wi-Fi network. Zapling checks this page fo
 ## What it does
 
 - Directions, volume, channels, numbers, source and power off
-- One-tap apps and a button for your games console (HDMI)
+- One-tap apps and an HDMI button for a console, streaming box or computer
 - Voice commands in English and Turkish
 - Typing into the TV's own search boxes from your phone (YouTube and Netflix use their own keyboards, so this doesn't work inside them)
 - Home screen widgets
