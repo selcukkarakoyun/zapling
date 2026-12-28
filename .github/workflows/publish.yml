@@ -3,6 +3,9 @@ name: Yayınla
 # Yalnızca elle çalışır: Actions > Yayınla > Run workflow
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [next/version.txt]
 
 permissions:
   contents: write
