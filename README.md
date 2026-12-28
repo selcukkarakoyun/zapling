@@ -12,7 +12,7 @@ A TV remote for Samsung smart TVs, on your Android phone. In English and Turkish
 2. Open it on your phone and allow the install.
 3. Turn on the TV, open Zapling, tap **Find and connect my TV**, then choose **Allow** on the TV.
 
-Your phone and TV must be on the same Wi-Fi network. Zapling checks this page for new versions and offers to install them.
+Your phone and TV must be on the same Wi-Fi network. When you open it, Zapling checks this page for a new version and updates itself. Your phone may ask you to confirm.
 
 ## What it does
 
@@ -44,7 +44,7 @@ Samsung akıllı TV'ler için Android kumanda uygulaması. Reklam ve hesap yok.
 2. Telefonunda aç ve kuruluma izin ver.
 3. TV'yi aç, Zapling'de **TV'yi bul ve bağlan**'a bas, TV'de **İzin ver**'i seç.
 
-Telefon ve TV aynı Wi-Fi ağında olmalı. Uygulama yeni sürümleri buradan kendisi bulur.
+Telefon ve TV aynı Wi-Fi ağında olmalı. Zapling açılınca yeni sürüm varsa kendini günceller, telefon onay isteyebilir.
 
 ---
 
