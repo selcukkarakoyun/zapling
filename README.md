@@ -4,7 +4,7 @@
 
 A TV remote for Samsung smart TVs, on your Android phone. In English and Turkish. No ads, no account.
 
-<img src="images/remote.png" width="220" alt="Remote screen"> <img src="images/voice.png" width="220" alt="Voice commands"> <img src="images/widgets.png" width="220" alt="Home screen widgets">
+<img src="images/remote.png" width="220" alt="Remote screen"> <img src="images/panel.png" width="220" alt="YouTube panel with arrows, search, skip and play keys"> <img src="images/voice.png" width="220" alt="Voice commands"> <img src="images/widgets.png" width="220" alt="Home screen widgets">
 
 ## Install
 
@@ -18,6 +18,7 @@ Your phone and TV must be on the same Wi-Fi network. When you open it, Zapling c
 
 - Directions, volume, channels, numbers, source and power off
 - One-tap apps and an HDMI button for a console, streaming box or computer
+- Changes with the app on the TV: YouTube, Spotify, Prime Video and Netflix get their own colors and keys, such as play/pause, 10-second skips and next song
 - Voice commands in English and Turkish
 - Typing into the TV's own search boxes from your phone (YouTube and Netflix use their own keyboards, so this doesn't work inside them)
 - Home screen widgets
